@@ -1,9 +1,7 @@
 # Hi there, I'm Ubaid Shabbir 👋
 
 <p align="left">
-  <a href="https://github.com">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
+  <img src="https://demolab.com" alt="Typing SVG" />
 </p>
 
 ---
@@ -19,23 +17,23 @@
 ### 🛠️ Core Competencies & Technical Skills
 
 #### 💻 Frontend Engineering
-![React](https://shields.io)
-![JavaScript](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![Bootstrap](https://shields.io)
+<img src="https://shields.io" alt="React" />
+<img src="https://shields.io" alt="JavaScript" />
+<img src="https://shields.io" alt="HTML5" />
+<img src="https://shields.io" alt="CSS3" />
+<img src="https://shields.io" alt="Bootstrap" />
 
 #### ⚙️ Backend Architecture & Databases
-![NodeJS](https://shields.io)
-![Express.js](https://shields.io)
-![MongoDB](https://shields.io)
-![MySQL](https://shields.io)
+<img src="https://shields.io" alt="NodeJS" />
+<img src="https://shields.io" alt="Express" />
+<img src="https://shields.io" alt="MongoDB" />
+<img src="https://shields.io" alt="MySQL" />
 
 #### 🧰 Developer Tools & Environment
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![VS Code](https://shields.io)
-![Linux](https://shields.io)
+<img src="https://shields.io" alt="Git" />
+<img src="https://shields.io" alt="GitHub" />
+<img src="https://shields.io" alt="VS Code" />
+<img src="https://shields.io" alt="Linux" />
 
 ---
 
@@ -62,9 +60,6 @@ If you are looking for a dedicated software engineer who writes clean code and d
   </a>
   <a href="https://linkedin.com" target="_blank">
     <img src="https://shields.io" alt="LinkedIn Badge" />
-  </a>
-  <a href="https://yourportfolio.com" target="_blank">
-    <img src="https://shields.io" alt="Portfolio Badge" />
   </a>
 </p>
 
